@@ -1,4 +1,4 @@
-# Circuit & Core EP01: UPI payment timeout and double debit
+# Circuit & Core : UPI payment timeout and double debit
 
 ₹500 is debited, the screen says "failed", and the friend gets nothing. This spec shows how a wrong retry turns that into a double debit, and how to fix it.
 
