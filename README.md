@@ -14,12 +14,12 @@
 
 ```mermaid
 flowchart TD
-  A[Payment app] -->|1. Pay, TXN-A71| N[NPCI switch]
-  N -->|2. Debit Rs 500| B[Aapka bank]
-  N -->|3. Credit Rs 500| D[Dost ka bank]
-  D -. 4. Reply lost .-> N
+  A[Payment app] -->|"1: Pay, TXN-A71"| N[NPCI switch]
+  N -->|"2: Debit Rs 500"| B[Aapka bank]
+  N -->|"3: Credit Rs 500"| D[Dost ka bank]
+  D -.->|"4: Reply lost"| N
   N -->|Timeout| A
-  A -->|5. Retry, NEW ID TXN-B08| N
+  A -->|"5: Retry, NEW ID TXN-B08"| N
   style D fill:#EF4444,color:#fff
 ```
 
@@ -27,12 +27,12 @@ flowchart TD
 
 ```mermaid
 flowchart TD
-  A[Payment app] -->|1. Pay, TXN-A71| N[NPCI switch]
-  N -->|2. Debit Rs 500| B[Aapka bank]
-  N -->|3. Credit Rs 500| D[Dost ka bank]
-  D -. 4. Reply lost .-> N
+  A[Payment app] -->|"1: Pay, TXN-A71"| N[NPCI switch]
+  N -->|"2: Debit Rs 500"| B[Aapka bank]
+  N -->|"3: Credit Rs 500"| D[Dost ka bank]
+  D -.->|"4: Reply lost"| N
   N -->|Timeout| P[Mark PENDING]
-  P -->|5. Status check, SAME ID TXN-A71| N
+  P -->|"5: Status check, SAME ID TXN-A71"| N
   style P fill:#10B981,color:#fff
 ```
 
